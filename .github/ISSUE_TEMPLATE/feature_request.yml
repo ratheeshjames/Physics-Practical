@@ -1,0 +1,19 @@
+name: Feature Request
+description: Suggest an improvement for exam grading, UI ergonomics, or PDF templates
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Lab workflow problem or need
+      description: What practical examination workflow would this improve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: Describe how you envision the feature working.
+    validations:
+      required: true

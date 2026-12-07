@@ -1,0 +1,6 @@
+{
+  "name": "Physics Practical",
+  "description": "Offline-first Kerala DHSE Plus Two Physics Practical Examination (40 Marks) grader and single-page A4 vector PDF exporter.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

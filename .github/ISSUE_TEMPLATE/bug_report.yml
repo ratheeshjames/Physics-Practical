@@ -1,0 +1,34 @@
+name: Bug Report
+description: Report a crash, grading calculation issue, or PDF export bug
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the issue clearly.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open exam batch...
+        2. Tap on...
+        3. Observe...
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: App version & Android version
+      placeholder: "e.g., v1.0.0 on Android 15 (Pixel 8)"
+    validations:
+      required: true
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots or exported PDF notes (optional)
+      description: Attach screenshots if relevant (please redact real student names).

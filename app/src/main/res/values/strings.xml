@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Physics Practical</string>
+    <string name="subject_full_title">Higher Secondary Physics Practical Examination</string>
+    <string name="export_pdf_label">EXPORT PDF</string>
+    <string name="new_exam_label">NEW BATCH</string>
+    <string name="add_student_placeholder">+ Enter student name…</string>
+    <string name="add_button_label">ADD</string>
+    <string name="prev_button_label">PREV</string>
+    <string name="next_button_label">NEXT</string>
+    <string name="absent_label">ABSENT</string>
+    <string name="clear_label">CLEAR</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_clone_exam">Clone exam batch metadata</string>
+    <string name="cd_delete_exam">Delete exam batch</string>
+    <string name="cd_delete_student">Remove student</string>
+    <string name="cd_close_modal">Close dialog</string>
+    <string name="cd_select_student">Open student switcher</string>
+    <string name="cd_edit_exam">Edit exam details</string>
+    <string name="cd_edit_student">Edit student details</string>
+    <string name="cd_share_pdf">Share exported PDF</string>
+    <string name="cd_open_pdf">Open exported PDF</string>
+</resources>
